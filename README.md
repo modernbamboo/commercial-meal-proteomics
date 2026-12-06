@@ -1,5 +1,7 @@
 # Proteomic Signatures of Commercial Meal Consumption and Chronic Disease
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24887092.svg)](https://doi.org/10.5281/zenodo.24887092)
+
 Analysis code for *"Proteomic signatures of commercial meal consumption are associated with the risk of multiple chronic diseases"*.
 
 ## Overview
