@@ -1,0 +1,16 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+data/
+results/
+*.csv
+*.tsv
+*.rds
+*.RData
+*.h5ad
+*.gz
+*.tbi
+Rplots.pdf
