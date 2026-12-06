@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying manuscript."
+title: "Proteomic signatures of commercial meal consumption are associated with the risk of multiple chronic diseases"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/modernbamboo/commercial-meal-proteomics"
+authors:
+  - family-names: Zhao
+    given-names: Yao
+    affiliation: "Department of General Surgery, The First Affiliated Hospital of Nanjing Medical University; Chinese Academy of Medical Sciences and Peking Union Medical College"
+  - family-names: Xiang
+    given-names: Jiahui
+    affiliation: "Chinese Academy of Medical Sciences and Peking Union Medical College"
+  - family-names: Chen
+    given-names: Yuxin
+    affiliation: "Chinese Academy of Medical Sciences and Peking Union Medical College"
+  - family-names: Ji
+    given-names: Xin
+    affiliation: "Department of Nuclear Medicine, The First Affiliated Hospital of Nanjing Medical University"
+  - family-names: Chen
+    given-names: Zhe
+    affiliation: "Laboratory of Cough, Affiliated Kunshan Hospital of Jiangsu University"
+  - family-names: Yang
+    given-names: Ling
+    affiliation: "Department of Gastroenterology, The First Affiliated Hospital, Zhejiang University School of Medicine"
+  - family-names: Sun
+    given-names: Lejia
+    affiliation: "Department of General Surgery, The First Affiliated Hospital of Nanjing Medical University"
+  - family-names: Feng
+    given-names: Yifei
+    affiliation: "Department of General Surgery, The First Affiliated Hospital of Nanjing Medical University"
